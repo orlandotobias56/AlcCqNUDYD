@@ -1,0 +1,18 @@
+```python
+import random
+
+animals = ['cat', 'dog', 'rabbit', 'hamster', 'turtle']
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+
+animal = random.choice(animals)
+color = random.choice(colors)
+
+if animal == 'cat' and color == 'black':
+    print("You have a black cat!")
+elif animal == 'dog' and color == 'brown':
+    print("You have a brown dog!")
+elif animal == 'rabbit' and color == 'white':
+    print("You have a white rabbit!")
+else:
+    print("You have a", color, animal+"!")
+```
